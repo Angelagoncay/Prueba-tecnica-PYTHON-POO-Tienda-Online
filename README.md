@@ -1,4 +1,5 @@
 **PROYECTO** Evaluación Final Módulo 1.
+
 Prueba técnica: **Sistema de Gestión de Inventario y Ventas para E-commerce (Python - POO)**
 
 
@@ -29,6 +30,6 @@ Y por supuesto, la comprobación efectiva de cada método: incluyendo en la mism
 **2.**	¿Cómo compruebo el método para saber si funciona? Los pasos a seguir para la comprobación del método.
 **3.**	Demostración funcional del método.
 
+<img width="247" height="135" alt="LOGO ADALAB" src="https://github.com/user-attachments/assets/b81fe225-b3c6-4688-b68e-5e39faf02d3a" />
 
-**Autora: Ángela González Cayero. Fecha de entrega: 18-08-2025**
-
+**Autora: Ángela González Cayero Fecha: 18/ 08/2025 Correo electrónico: angelagoncay@gmail.com**
